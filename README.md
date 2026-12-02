@@ -2,7 +2,7 @@
 
 This repository contains scripts and functions used to process and analyze the data featured in the publication:
 
-📄 **Cogels M. et al., [Publication Title] ([Link])**
+📄 **Cogels M. et al., Immuno-radiotherapy enhances tumor control and induces abscopal responses in a humanized mouse model** (https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1774955/full)
 
 ---
 
@@ -25,7 +25,7 @@ Contains:
 
 ## 📊 Data Availability
 All additional data required to replicate the analyses can be accessed at:
-🔗 **[Zenodo / Data Repository Link]**
+🔗 **https://zenodo.org/records/16323394**
 
 ---
 
@@ -38,8 +38,8 @@ The scripts in this repository have been tested with the following software vers
 ## 📢 Citation
 If you use these scripts and analyses in your research, please cite:
 
-📄 **Cogels M., et al., [Title of the Paper]**
-📌 **Publication Link: [Link]**
+📄 **Cogels M., et al., Immuno-radiotherapy enhances tumor control and induces abscopal responses in a humanized mouse model**
+📌 **Publication Link: [(https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1774955/full)]**
 
 ---
 
