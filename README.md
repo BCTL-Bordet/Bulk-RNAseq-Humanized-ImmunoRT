@@ -39,7 +39,7 @@ The scripts in this repository have been tested with the following software vers
 If you use these scripts and analyses in your research, please cite:
 
 📄 **Cogels M., et al., Immuno-radiotherapy enhances tumor control and induces abscopal responses in a humanized mouse model**
-📌 **Publication Link: [(https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1774955/full)]**
+📌 **Publication Link: (https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1774955/full)**
 
 ---
 
